@@ -1,0 +1,11 @@
+[02/03/2026 12:51:19] USER: Trastando... | AI: Paulo, com um saldo de R$7.000,00 e um perfil arrojado, você pode considerar alocar seus recursos entre produtos com bom potencial de valorização e segurança. Para garantir liquidez e fiscais, o Tesouro IPCA+ 2035 e a LCI Imobiliária Ágora apresentam-se como boas opções de Renda Fixa.
+
+Para um maior crescimento, considere ações como o BBDC4, desde que analise seu preço em relação ao valor intrínseco. O COE Global Tech oferece exposição a tecnologia, mas atente-se às taxas escondidas. Evite o Título de Capitalização, pois não é um investimento sólido.
+[02/03/2026 12:51:56] USER: Aeroporto 50.000 | AI: Com um saldo de R$50.000,00, Paulo, você tem mais opções a explorar. A recomendação é diversificar entre produtos de Renda Fixa e Renda Variável. O Tesouro IPCA+ 2035 e a LCI Imobiliária Ágora continuam sendo boas escolhas para segurança e liquidez.
+
+Considere aumentar a alocação em ações, como BBDC4, para potencial de valorização, e fique atento ao COE Global Tech, levando em conta as taxas. Mantenha uma pequena parte em reservas emergenciais com o CDB Pós-Fixado Bradesco para liquidez diária. Evite títulos de capitalização.
+[02/03/2026 12:53:16] USER: Eu quero aportar mais 25.000 e distribuir apenas em aplicações de resgate automatico e baixo risco. | AI: Com a adição de R$25.000,00, totalizando R$75.000,00, você pode concentrar sua alocação em produtos de baixo risco e liquidez. O CDB Pós-Fixado Bradesco e o Tesouro IPCA+ 2035 são ideais, oferecendo resgata automática e segurança.
+
+Outra boa opção é a LCI Imobiliária Ágora, que também proporciona isenção de IR. Com essa distribuição, você garantirá segurança e acesso rápido aos seus fundos, alinhando-se ao seu perfil de risco.
+[2026-03-02 13:07:04.884048] U: Estou recebendo R$10.000 e quero uma estrat�gia para investir. | A: Invista 50% em a��es subvalorizadas e 50% em t�tulos seguros. Foque na an�lise fundamental e mantenha a diversifica��o. Avalie regularmente suas posi��es.
+[2026-03-02 13:07:44.912802] U: Voc� pode me indicar quais seriam os t�tulos seguros? | A: Considere t�tulos p�blicos federais, como Tesouro Selic e Tesouro IPCA, al�m de CDBs de bancos s�lidos. Priorize as op��es com liquidez e seguran�a.

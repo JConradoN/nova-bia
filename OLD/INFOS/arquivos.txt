@@ -1,0 +1,106 @@
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+lar--          02/03/2026    14:40                data
+lar--          02/03/2026    15:56                docs
+l----          02/03/2026    14:44                src
+l----          02/03/2026    15:58                versions
+la---          02/03/2026    14:48            258 .gitignore
+-a---          02/03/2026    16:40              0 arquivos.txt
+la---          02/03/2026    16:20           4307 D_README.md
+la---          02/03/2026    16:10            144 requirements.txt
+la---          02/03/2026    15:28           2760 system_prompt.txt
+la---          02/03/2026    15:36         164160 temp_voice.mp3
+la---          02/03/2026    15:36         368684 voice.wav
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO\data
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+lar--          02/03/2026    14:40                carlos_heitor
+lar--          02/03/2026    14:40                dio_mio
+lar--          02/03/2026    14:41                joao_silva
+lar--          02/03/2026    14:40                lucia_vasconcelos
+lar--          02/03/2026    14:55                maria_chaves
+lar--          02/03/2026    14:41                paulo_mauricio
+la---          02/03/2026    11:59           1664 produtos_financeiros.json
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO\data\carlos_heitor
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+la---          02/03/2026    11:44            126 perfil_investidor.json
+la---          02/03/2026    11:44            102 transacoes.csv
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO\data\dio_mio
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+la---          02/03/2026    11:44            116 perfil_investidor.json
+la---          02/03/2026    11:44            101 transacoes.csv
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO\data\joao_silva
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+la---          02/03/2026    08:52            468 historico_atendimento.csv
+la---          02/03/2026    08:52            556 perfil_investidor.json
+la---          02/03/2026    08:52            475 transacoes.csv
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO\data\lucia_vasconcelos
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+la---          02/03/2026    11:44            127 perfil_investidor.json
+la---          02/03/2026    11:44             99 transacoes.csv
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO\data\maria_chaves
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+la---          02/03/2026    11:44            122 perfil_investidor.json
+la---          02/03/2026    14:55             98 transacoes.csv
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO\data\paulo_mauricio
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+la---          02/03/2026    11:44            117 perfil_investidor.json
+la---          02/03/2026    11:44             94 transacoes.csv
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO\docs
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+la---          02/03/2026    15:02            932 01-documentacao-agente.md
+la---          02/03/2026    15:04            753 02-base-conhecimento.md
+la---          02/03/2026    15:06            724 03-prompts.md
+la---          02/03/2026    15:07            518 04-metricas.md
+la---          02/03/2026    09:43           2618 05-pitch.md
+la---          02/03/2026    15:56           2660 CHANGELOG.md
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO\src
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+la---          02/03/2026    14:44           5127 GRAHAM-IO_v017.py
+
+    Directory: C:\Users\morph\OneDrive\Documentos\GitHub\DIO-BOOTCAMP-Projeto_final-GRAHAM-IO\versions
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+la---          02/03/2026    09:50           4031 GRAHAM-IO_v001.py
+la---          02/03/2026    15:46           4521 GRAHAM-IO_v002.py
+la---          02/03/2026    15:46           5346 GRAHAM-IO_v003.py
+la---          02/03/2026    11:11           5078 GRAHAM-IO_v004.py
+la---          02/03/2026    15:48           4903 GRAHAM-IO_v005.py
+la---          02/03/2026    15:48           6235 GRAHAM-IO_v006.py
+la---          02/03/2026    15:49           6485 GRAHAM-IO_v007.py
+la---          02/03/2026    15:50           4979 GRAHAM-IO_v008.py
+la---          02/03/2026    15:50           6359 GRAHAM-IO_v009.py
+la---          02/03/2026    15:51           4532 GRAHAM-IO_v010.py
+la---          02/03/2026    15:51           5268 GRAHAM-IO_v011.py
+la---          02/03/2026    15:52           4386 GRAHAM-IO_v012.py
+
